@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #f7fcf5;
+    --color-foreground: #0e150c;
+    --color-card: #fdfffd;
+    --color-card-foreground: #0e150c;
+    --color-primary: #399d57;
+    --color-on-primary: #111111;
+    --color-accent: #399d57;
+    --color-on-accent: #111111;
+    --color-secondary: #e9efe8;
+    --color-on-secondary: #0e150c;
+    --color-muted: #e9efe8;
+    --color-muted-foreground: #5d665b;
+    --color-border: #dbe0d9;
+    --color-ring: #399d57;
+    --color-destructive: #c9302d;
+    --color-on-destructive: #ffffff;
+  }
+
+  .dark {
+    --color-background: #0f130e;
+    --color-foreground: #e0e8dd;
+    --color-card: #151a14;
+    --color-card-foreground: #e0e8dd;
+    --color-primary: #4cb868;
+    --color-on-primary: #0a0f0a;
+    --color-accent: #4cb868;
+    --color-on-accent: #0a0f0a;
+    --color-secondary: #1a2419;
+    --color-on-secondary: #e0e8dd;
+    --color-muted: #1a2419;
+    --color-muted-foreground: #8a9686;
+    --color-border: #252e23;
+    --color-ring: #4cb868;
+    --color-destructive: #e05553;
+    --color-on-destructive: #ffffff;
+  }
+}
+
+/* Spin animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
