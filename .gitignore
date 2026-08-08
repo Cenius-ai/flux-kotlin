@@ -1,0 +1,8 @@
+.env
+.gradle/
+build/
+.gradle/
+*.class
+*.jar
+node_modules/
+tailwindcss-linux-x64
