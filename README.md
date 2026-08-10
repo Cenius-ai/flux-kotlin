@@ -74,7 +74,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Kotlin/Ktor application, delivered as a complete, runnable project (50 files). Top-level layout: `gradle/`, `src/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+Kotlin/Ktor application, delivered as a complete, runnable project (37 files). Top-level layout: `gradle/`, `src/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
