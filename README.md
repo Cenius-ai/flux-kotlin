@@ -1,6 +1,7 @@
 # Flux — production-ready Kotlin/Ktor e-commerce storefront starter
 
-**Flux** is a free, open-source e-commerce storefront built with Kotlin/Ktor. A web-based conference event management and ticketing application built with Ktor, offering event browsing, detail viewing, and guest checkout with mock payment. Run it locally, deploy it as a self-hosted e-commerce storefront, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+A Kotlin/Ktor e-commerce storefront, open-source and ready to self-host: that's **Flux**. A web-based conference event management and ticketing application built with Ktor, offering event browsing, detail viewing, and guest checkout with mock payment. Flux ships complete — source, design assets, seed data — under the Apache-2.0 license; no cloud account needed. [Remix Flux on cenius.ai](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin) for a custom build.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-Kotlin%2FKtor-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,7 +17,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Flux demo — e-commerce storefront built with Kotlin/Ktor](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+▶ **[See it in action](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin)** — full demo on the project page · [MP4](.github/media/demo.mp4)
 
 ## Screenshots
 
@@ -74,21 +75,21 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Kotlin/Ktor application, delivered as a complete, runnable project (37 files). Top-level layout: `gradle/`, `src/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+Open the repo and you'll find a complete Kotlin/Ktor application (37 files). Top-level layout: `gradle/`, `src/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
 ### How do I run Flux on my own server?
 
-Everything you need ships in this repo: clone it, run `./install.sh` to install dependencies and seed demo data, then follow [`INSTALL.md`](INSTALL.md) to start it. No external services required.
+Pull the repo, run `./install.sh`, and you are up — the script installs packages and pre-seeds the database. [`INSTALL.md`](INSTALL.md) covers any platform-specific tweaks.
 
-### Is white-labeling Flux allowed?
+### Is it possible to white-label Flux for a client?
 
 Yes. You can edit the source directly under the MIT license, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin) — the platform route grants full rebrand and relicense rights over your derivative.
 
 ### How can I customize Flux without editing code?
 
-Yes — [load it on cenius.ai](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin), describe the change in plain English, and you get back a new downloadable build with the modification applied.
+Non-developers can use [cenius.ai](https://cenius.ai/marketplace/p/flux-2?ref=gh&utm_campaign=flux-kotlin) to make changes. Describe your goal in everyday language and the platform delivers an updated, ready-to-run project — zero coding on your part.
 
 ### What is Flux built with?
 
